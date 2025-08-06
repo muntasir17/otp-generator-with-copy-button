@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Generator with copy button</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 min-h-screen flex items-center justify-center font-sans ">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+  .animate-spin-slow {
+      animation: spin 3s linear infinite;
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+<br>
+
+
+<div class="w-[380px] h-[200px] bg-white/80 backdrop-blur-md rounded-xl shadow-2xl p-6 flex flex-col justify-between">
+<div class="text-center">
+<h1 class="otpText text-3xl font-bold text-gray-800 tracking-widest ">••••••</h1>
+<p class="text-sm text-gray-500 mt-2">Your secure OTP</p>
+</div>
+<div class="flex justify-between items-center mt-4">
+<button class="copyBtn flex items-center gap-2 bg-green-500 text-white px-4 py-2 rounded-lg shadow hover:bg-green-600 transition cursor-pointer">
+<i class="fas fa-copy"></i>
+Copy</button>
+<button class="generateBtn flex items-center gap-2 bg-blue-500 text-white px-4 py-2 rounded-lg shadow hover:bg-blue-600 transition cursor-pointer">
+<i class="fas fa-sync-alt animate-spin-slow"></i>
+Generate</button></div></div>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
